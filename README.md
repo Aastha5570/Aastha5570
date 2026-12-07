@@ -20,7 +20,7 @@
 - Proficient in **SQL** and database management.
 - Skilled in **Full-Stack Development**, with proficiency in both frontend and backend technologies.
 - Experienced in **Application Development**, focusing on building efficient and user-friendly applications.
-- Maintained an overall **CGPA of 9.3** through the second year; currently pursuing the third year.
+- Maintained an overall **CGPA of 9.3** through the second year; currently pursuing the third year(6th sem).
 
 ---
 
