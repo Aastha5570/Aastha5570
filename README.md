@@ -5,6 +5,8 @@
 
 ---
 
+### Genuine Code over contribution counts. Progress over appearances.
+
 ###  About Me:
 -  I’m a **Full Stack Developer** with a strong focus on **MERN Stack**
 -  I develop mobile applications using both **React Native** and **Flutter**
