@@ -5,7 +5,7 @@
 
 ---
 
-### Genuine Code over contribution counts. Progress over appearances.
+**I believe in meaningful commits, not just a green contribution graph. Every commit should represent progress, purpose, and problem-solving**
 
 ###  About Me:
 -  I’m a **Full Stack Developer** with a strong focus on **MERN Stack**
