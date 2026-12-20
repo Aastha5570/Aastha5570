@@ -42,6 +42,13 @@
 
 ---
 
+###  Languages and Tools:
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,react,html,css,js,git,github,vscode,flutter" />
+</p>
+
+---
+
 ###  Contact Me:
 - 📧 Email: **aasthagupta5570@gmail.com**
 
@@ -49,12 +56,5 @@
 
 ###  EDUCATION :
 B.E. IN Computer Engineering (2024-2028)
-
----
-
-###  Languages and Tools:
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,react,html,css,js,git,github,vscode,flutter" />
-</p>
 
 ---
