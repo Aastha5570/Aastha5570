@@ -5,9 +5,7 @@
 
 ---
 
-### 🌐 My Portfolio:
-- Explore my portfolio to know more about my projects, skills, and experience.
-- **[Visit My Portfolio](https://portfolio-aastha-five.vercel.app/)**
+###  My Portfolio: **[Visit My Portfolio](https://portfolio-aastha-five.vercel.app/)**
 
 ---
 
