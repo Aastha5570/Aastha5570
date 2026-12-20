@@ -5,6 +5,12 @@
 
 ---
 
+### 🌐 My Portfolio:
+- Explore my portfolio to know more about my projects, skills, and experience.
+- **[Visit My Portfolio](https://portfolio-aastha-five.vercel.app/)**
+
+---
+
 **I believe in meaningful commits, not just a green contribution graph. Every commit should represent progress, purpose, and problem-solving**
 
 ###  About Me:
