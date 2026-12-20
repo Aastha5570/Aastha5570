@@ -6,6 +6,18 @@
 ---
 
 ###  My Portfolio: **[Visit My Portfolio](https://portfolio-aastha-five.vercel.app/)**
+###  Connect with me:
+<p align="left">
+  <a href="https://www.linkedin.com/in/aastha-gupta-438410315" target="blank">
+    <img align="center" src="https://skillicons.dev/icons?i=linkedin" height="40" width="40" />
+  </a>
+  <a href="mailto:aasthagupta5570@gmail.com" target="blank">
+    <img align="center" src="https://skillicons.dev/icons?i=gmail" height="40" width="40" />
+  </a>
+  <a href="https://github.com/Aastha5570" target="blank">
+    <img align="center" src="https://skillicons.dev/icons?i=github" height="40" width="40" />
+  </a>
+</p>
 
 ---
 
@@ -46,16 +58,3 @@ B.E. IN Computer Engineering (2024-2028)
 </p>
 
 ---
-
-###  Connect with me:
-<p align="left">
-  <a href="https://www.linkedin.com/in/aastha-gupta-438410315" target="blank">
-    <img align="center" src="https://skillicons.dev/icons?i=linkedin" height="40" width="40" />
-  </a>
-  <a href="mailto:aasthagupta5570@gmail.com" target="blank">
-    <img align="center" src="https://skillicons.dev/icons?i=gmail" height="40" width="40" />
-  </a>
-  <a href="https://github.com/Aastha5570" target="blank">
-    <img align="center" src="https://skillicons.dev/icons?i=github" height="40" width="40" />
-  </a>
-</p>
